@@ -1,0 +1,11 @@
+celery==5.3.1
+redis==4.5.5
+openai-whisper==20231117
+torch==2.0.1+cu118 --extra-index-url https://download.pytorch.org/whl/cu118
+pydantic==2.0.2
+boto3==1.26.137
+requests==2.31.0
+numpy==1.24.3
+psycopg2-binary==2.9.6
+sqlalchemy==2.0.15
+elevenlabs==0.2.26

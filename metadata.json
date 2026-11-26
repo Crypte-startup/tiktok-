@@ -1,0 +1,6 @@
+{
+  "name": "Satanizer Web",
+  "description": "Plateforme IA d'anti-repost et de viralité vidéo pour TikTok, Shorts et Reels sans authentification.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
